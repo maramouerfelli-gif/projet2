@@ -1,0 +1,71 @@
+:root {
+  --fond: #f4efe6;
+  --carte: #ffffff;
+  --accent: #35526b;
+  --texte: #2c2c2c;
+  --danger: #a32d2d;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Georgia, serif;
+  background: var(--fond);
+  color: var(--texte);
+  padding: 2rem 1rem;
+}
+
+.application {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: var(--carte);
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+h1 { text-align: center; color: var(--accent); margin-bottom: 1.5rem; }
+
+label { display: block; margin-bottom: 0.4rem; }
+
+.ligne, .tache { display: flex; gap: 0.5rem; align-items: center; }
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 0.6rem;
+  font: inherit;
+  border: 1px solid #aaa;
+  border-radius: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.erreur { min-height: 1.5rem; color: var(--danger); font-size: 0.9rem; }
+
+.filtres { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 1rem; }
+.filtres button { background: transparent; color: var(--accent); }
+.filtres button.actif { background: var(--accent); color: #fff; }
+
+.liste { list-style: none; }
+
+.tache {
+  flex-wrap: wrap;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.texte { flex: 1; min-width: 8rem; overflow-wrap: anywhere; }
+.tache.terminee .texte { text-decoration: line-through; color: #6b6b6b; }
+
+.tache .supprimer { background: var(--danger); border-color: var(--danger); }
+
+footer { margin-top: 1rem; text-align: center; font-weight: bold;}

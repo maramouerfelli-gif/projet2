@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma liste de tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="application">
+    <header>
+      <h1>Ma liste de tâches</h1>
+    </header>
+
+    <form class="ajout" id="formulaire">
+      <label for="saisie">Nouvelle tâche</label>
+      <div class="ligne">
+        <input type="text" id="saisie" maxlength="100" autocomplete="off">
+        <button type="submit">Ajouter</button>
+      </div>
+      <p class="erreur" id="erreur" role="alert"></p>
+    </form>
+
+    <nav class="filtres" aria-label="Filtrer les tâches">
+      <button type="button" class="actif" data-filtre="toutes">Toutes</button>
+      <button type="button" data-filtre="actives">Actives</button>
+      <button type="button" data-filtre="terminees">Terminées</button>
+    </nav>
+
+    <ul class="liste" id="liste"></ul>
+
+    <footer>
+      <p id="compteur"></p>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
